@@ -1,0 +1,86 @@
+[
+  {
+    "tool": "JeePredictor 2026",
+    "url": "https://jeepredictor.in/articles/jee-mains-marks-vs-percentile-vs-rank-2026",
+    "finding": "April shift matrix; model-based and conflicting with other sources",
+    "disposition": "Existing rows remain labeled unofficial; no new values merged"
+  },
+  {
+    "tool": "GetMyUni 2022",
+    "url": "https://www.getmyuni.com/articles/jee-main-2022-marks-vs-percentile",
+    "finding": "National mark bins and percentile ranges, not shift-wise points",
+    "disposition": "Rejected for shift training"
+  },
+  {
+    "tool": "CollegeDekho 2024",
+    "url": "https://www.collegedekho.com/news/jee-main-percentile-score-january-2024-49277/",
+    "finding": "Expected ranges rather than exact shift-level observations",
+    "disposition": "Rejected for shift training"
+  },
+  {
+    "tool": "AdityaOnam predictor repository",
+    "url": "https://github.com/AdityaOnam/jee-percentile-predictor",
+    "finding": "2023 January transcription matches Rankers PDF; other curves include community/model estimates",
+    "disposition": "Only cross-checked 2023 January points imported"
+  },
+  {
+    "tool": "SrijanDS rank predictor",
+    "url": "https://github.com/SrijanDS/rank_predictor",
+    "finding": "301 rows explicitly described as estimates by difficulty",
+    "disposition": "Rejected as historical observations"
+  },
+  {
+    "tool": "Manthanshah JEE percentile",
+    "url": "https://github.com/manthanshah2502-jpg/Jee-percentile-",
+    "finding": "2025/2026 thresholds with linear interpolation and conflicting April values",
+    "disposition": "Not merged"
+  },
+  {
+    "tool": "okkaayyush 2026 predictor",
+    "url": "https://github.com/okkaayyush/jee-main-2026-percentile-predictor",
+    "finding": "Hardcoded base curve and shift adjustments",
+    "disposition": "Rejected as generated data"
+  },
+  {
+    "tool": "Ayushk4043 rank predictor",
+    "url": "https://github.com/Ayushk4043/Jee-mains-rank-predictor",
+    "finding": "2017/2018 marks and ranks without percentile, session, or shift fields",
+    "disposition": "Rejected for matched-curve training"
+  },
+  {
+    "tool": "Anshika marks-vs-percentile",
+    "url": "https://github.com/anshika110922/JEE_MAIN_MARKS_VS_PERCENTILE",
+    "finding": "Workbook has marks and percentile but no year, session, shift, or provenance",
+    "disposition": "Rejected for shift training"
+  },
+  {
+    "tool": "Vaibhav rank/percentile predictor",
+    "url": "https://github.com/Vaibhav-801/JEE-rank-and-percentile-predictor",
+    "finding": "Model depends on an unavailable local training CSV",
+    "disposition": "Rejected; no raw dataset available"
+  },
+  {
+    "tool": "Piyush percentile predictor",
+    "url": "https://github.com/Piyush2102/PercentilePredictorJEE",
+    "finding": "Hardcoded approximation formula",
+    "disposition": "Rejected as generated data"
+  },
+  {
+    "tool": "Sri Chaitanya 2020 January",
+    "url": "https://static.collegedekho.com/media/django-summernote/2020-03-17/2370b54b-dc88-466f-9bb3-eac9bcfca40a.pdf",
+    "finding": "Six January shifts with exact numeric mark thresholds from 60 through 100 percentile; blank cells and percentage rows excluded",
+    "disposition": "93 unofficial threshold rows imported in published-2020-2026-v3 and later versions"
+  },
+  {
+    "tool": "PW 2026 subject-wise",
+    "url": "https://www.pw.live/news/jee-mains-marks-vs-percentile-2026-subject-wise",
+    "finding": "Physics, Chemistry, and Mathematics estimates for January 21 S1/S2 at six percentile tiers",
+    "disposition": "36 unofficial rows imported with explicit two-shift coverage in published-2020-2026-v4"
+  },
+  {
+    "tool": "Scribd 2022 June table",
+    "url": "https://www.scribd.com/document/617261431/JEEMAIN-2022-MARKS-VS-PERCENTILES",
+    "finding": "Readable June Session 1 shift table, but not a January or April session",
+    "disposition": "Not imported; session was not relabeled to fit the predictor"
+  }
+]

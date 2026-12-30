@@ -1,0 +1,91 @@
+{
+  "retrieved_at": "2026-12-30T15:27:41.924503+00:00",
+  "dataset": "Mixed third-party thresholds and model-based estimates; not candidate-level observations or official NTA data; usage rights and source conflicts require review",
+  "raw_rows": 387,
+  "rows": 384,
+  "exclusion_row_basis": "real-observations-raw.csv physical row; header is row 1",
+  "exclusions": [
+    {
+      "row": 118,
+      "reason": "Contradictory percentile for duplicate raw mark within shift",
+      "kept_row": 108,
+      "kept_percentile": 93.0,
+      "excluded_percentile": 92.0,
+      "year": 2025,
+      "session": "January",
+      "shift": "2025-01-28-S1",
+      "raw_marks": 85
+    },
+    {
+      "row": 244,
+      "reason": "Contradictory percentile for duplicate raw mark within shift",
+      "kept_row": 235,
+      "kept_percentile": 93.1,
+      "excluded_percentile": 93.0,
+      "year": 2025,
+      "session": "April",
+      "shift": "2025-04-03-S2",
+      "raw_marks": 127
+    },
+    {
+      "row": 248,
+      "reason": "Contradictory percentile for duplicate raw mark within shift",
+      "kept_row": 239,
+      "kept_percentile": 93.1,
+      "excluded_percentile": 93.0,
+      "year": 2025,
+      "session": "April",
+      "shift": "2025-04-07-S2",
+      "raw_marks": 122
+    }
+  ],
+  "coverage": {
+    "2025-January": {
+      "shifts": 10,
+      "observations": 139,
+      "percentile_min": 90.0,
+      "percentile_max": 99.0
+    },
+    "2025-April": {
+      "shifts": 9,
+      "observations": 115,
+      "percentile_min": 92.0,
+      "percentile_max": 99.0
+    },
+    "2026-January": {
+      "shifts": 10,
+      "observations": 40,
+      "percentile_min": 90.0,
+      "percentile_max": 99.0
+    },
+    "2026-April": {
+      "shifts": 9,
+      "observations": 90,
+      "percentile_min": 90.0,
+      "percentile_max": 99.0
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.vedantu.com/jee-main/jee-main-marks-vs-percentile-2025",
+      "coverage": "2025 January and April shift-wise published tables",
+      "quality": "third-party aggregate; unofficial"
+    },
+    {
+      "url": "https://www.pw.live/news/jee-mains-marks-vs-percentile-2026-subject-wise",
+      "coverage": "2026 January shift-wise published table, four percentile tiers",
+      "quality": "third-party aggregate; unofficial"
+    },
+    {
+      "url": "https://jeepredictor.in/articles/jee-mains-marks-vs-percentile-vs-rank-2026",
+      "coverage": "2026 April shift-wise published table, ten percentile tiers",
+      "quality": "model-based estimate; unofficial; conflicting sources"
+    }
+  ],
+  "excluded": [
+    "Range-valued cells and summary rows; no midpoint imputation",
+    "Synthetic/model-generated curves and candidate-level identifiers",
+    "Conflicting 2026 values from other predictor pages were not merged into this snapshot",
+    "Years without a verifiable shift-wise matched table remain uncovered"
+  ]
+}

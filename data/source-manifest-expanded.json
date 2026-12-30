@@ -1,0 +1,151 @@
+{
+  "retrieved_at": "2026-12-30T17:15:24.078291+00:00",
+  "dataset": "Unofficial historical thresholds from 2023 January, 2025, and 2026; mixed third-party and model-based sources; not candidate-level observations or official NTA curves",
+  "raw_rows": 483,
+  "rows": 476,
+  "exclusion_row_basis": "source_file and physical row; header is row 1",
+  "exclusions": [
+    {
+      "row": 118,
+      "reason": "Contradictory percentile for duplicate raw mark within shift",
+      "kept_row": 108,
+      "kept_percentile": 93.0,
+      "excluded_percentile": 92.0,
+      "year": 2025,
+      "session": "January",
+      "shift": "2025-01-28-S1",
+      "raw_marks": 85,
+      "source_file": "real-observations-raw.csv"
+    },
+    {
+      "row": 244,
+      "reason": "Contradictory percentile for duplicate raw mark within shift",
+      "kept_row": 235,
+      "kept_percentile": 93.1,
+      "excluded_percentile": 93.0,
+      "year": 2025,
+      "session": "April",
+      "shift": "2025-04-03-S2",
+      "raw_marks": 127,
+      "source_file": "real-observations-raw.csv"
+    },
+    {
+      "row": 248,
+      "reason": "Contradictory percentile for duplicate raw mark within shift",
+      "kept_row": 239,
+      "kept_percentile": 93.1,
+      "excluded_percentile": 93.0,
+      "year": 2025,
+      "session": "April",
+      "shift": "2025-04-07-S2",
+      "raw_marks": 122,
+      "source_file": "real-observations-raw.csv"
+    },
+    {
+      "source_file": "real-observations-2023-raw.csv",
+      "row": 32,
+      "reason": "Contradictory percentile for duplicate raw mark within shift; both rows excluded",
+      "year": 2023,
+      "session": "January",
+      "shift": "2023-01-25-S2",
+      "raw_marks": 116,
+      "percentile": 96.5
+    },
+    {
+      "source_file": "real-observations-2023-raw.csv",
+      "row": 33,
+      "reason": "Contradictory percentile for duplicate raw mark within shift; both rows excluded",
+      "year": 2023,
+      "session": "January",
+      "shift": "2023-01-25-S2",
+      "raw_marks": 116,
+      "percentile": 96
+    },
+    {
+      "source_file": "real-observations-2023-raw.csv",
+      "row": 53,
+      "reason": "Contradictory percentile for duplicate raw mark within shift; both rows excluded",
+      "year": 2023,
+      "session": "January",
+      "shift": "2023-01-30-S1",
+      "raw_marks": 142,
+      "percentile": 98
+    },
+    {
+      "source_file": "real-observations-2023-raw.csv",
+      "row": 54,
+      "reason": "Contradictory percentile for duplicate raw mark within shift; both rows excluded",
+      "year": 2023,
+      "session": "January",
+      "shift": "2023-01-30-S1",
+      "raw_marks": 142,
+      "percentile": 97.5
+    }
+  ],
+  "coverage": {
+    "2025-January": {
+      "shifts": 10,
+      "observations": 139,
+      "percentile_min": 90.0,
+      "percentile_max": 99.0
+    },
+    "2025-April": {
+      "shifts": 9,
+      "observations": 115,
+      "percentile_min": 92.0,
+      "percentile_max": 99.0
+    },
+    "2026-January": {
+      "shifts": 10,
+      "observations": 40,
+      "percentile_min": 90.0,
+      "percentile_max": 99.0
+    },
+    "2026-April": {
+      "shifts": 9,
+      "observations": 90,
+      "percentile_min": 90.0,
+      "percentile_max": 99.0
+    },
+    "2023-January": {
+      "shifts": 12,
+      "observations": 92,
+      "percentile_min": 96.0,
+      "percentile_max": 99.5
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.vedantu.com/jee-main/jee-main-marks-vs-percentile-2025",
+      "coverage": "2025 January and April shift-wise published tables",
+      "quality": "third-party aggregate; unofficial"
+    },
+    {
+      "url": "https://www.pw.live/news/jee-mains-marks-vs-percentile-2026-subject-wise",
+      "coverage": "2026 January shift-wise published table, four percentile tiers",
+      "quality": "third-party aggregate; unofficial"
+    },
+    {
+      "url": "https://jeepredictor.in/articles/jee-mains-marks-vs-percentile-vs-rank-2026",
+      "coverage": "2026 April shift-wise published table, ten percentile tiers",
+      "quality": "model-based estimate; unofficial; conflicting sources"
+    },
+    {
+      "url": "https://myrankers.com/wp-content/uploads/2023/02/JAN-ATTEMPT-mark-vs-percentile.pdf",
+      "coverage": "2023 January shift-wise published table, 12 shifts and eight percentile tiers",
+      "quality": "third-party coaching table; unofficial"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/AdityaOnam/jee-percentile-predictor/main/data/percentiles/jee-main-2023-january-percentiles.json",
+      "coverage": "Structured transcription cross-checked against the Rankers PDF",
+      "quality": "community transcription; unofficial"
+    }
+  ],
+  "excluded": [
+    "Range-valued cells and summary rows; no midpoint imputation",
+    "Synthetic/model-generated curves and candidate-level identifiers",
+    "Contradictory duplicate mark/percentile points are excluded from the publishable snapshot",
+    "2017\u20132022, 2023 April, and 2024 remain uncovered because no verifiable shift-wise matched tables were found",
+    "Predictor-tool interpolations are research references, not historical observations"
+  ]
+}

@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.env
+.env.local
+.env*.local
+data/*.db
+data/*.db-shm
+data/*.db-wal
+*.log
+*.tsbuildinfo
+*.py[cod]
+__pycache__/
+.vercel/
+.DS_Store
