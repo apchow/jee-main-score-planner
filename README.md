@@ -1,5 +1,8 @@
 # JEE Main Score Planner
 
+**GitHub:** https://github.com/apchow/jee-main-score-planner
+**Production:** https://jee-main-score-planner.vercel.app
+
 A Next.js app for exploring **historical JEE Main Paper 1 (B.E./B.Tech) marks–percentile estimates** from clearly labeled third-party aggregate reference tables. It supports both directions:
 
 - **Marks → Percentile:** estimate a median percentile and a historical range across shifts.
