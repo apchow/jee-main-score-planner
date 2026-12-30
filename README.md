@@ -183,6 +183,7 @@ npm start
 2. Set strong `ADMIN_PASSWORD` and `ADMIN_SESSION_SECRET` values in Vercel and keep `COOKIE_SECURE=true` behind HTTPS.
 3. The public API routes use a **read-only in-memory SQLite snapshot** seeded from the four validated CSV files. `next.config.ts` explicitly traces those CSVs and `database/schema.sql` into the serverless functions. This mode does not persist writes.
 4. `/api/admin/publish` returns **503** on Vercel because local serverless storage is not durable. For writable admin publishing, use a managed SQL database or another persistent database adapter; do not rely on a local SQLite file or an ephemeral `/tmp` database.
+5. The connected project is `bt-74a8/jee-main-score-planner`; pushes to `main` trigger production deployments.
 
 The Node server deployment instructions above remain the option for full writable SQLite admin publishing.
 
